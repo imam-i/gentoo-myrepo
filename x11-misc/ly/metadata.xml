@@ -3,7 +3,7 @@
 <pkgmetadata>
 	<maintainer type="project">
 		<email>imam_i@mail.ru</email>
-		<name>ly</name>
+		<name>Imam</name>
 		<description>
 			Ly is a lightweight TUI (ncurses-like) display manager for Linux and BSD.
 		</description>

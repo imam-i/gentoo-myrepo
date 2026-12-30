@@ -4,14 +4,14 @@
 EAPI=7
 inherit git-r3
 
-DESCRIPTION="Ly - a TUI display manager."
+DESCRIPTION="Ly - a TUI display manager"
 HOMEPAGE="https://github.com/nullgemm/ly"
 EGIT_REPO_URI="https://github.com/nullgemm/${PN}.git"
 EGIT_COMMIT="v${PV}"
 
 LICENSE="WTFPL-2"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+#KEYWORDS="~amd64 ~x86"
 IUSE="X wayland systemd"
 
 RDEPEND="x11-libs/libxcb"

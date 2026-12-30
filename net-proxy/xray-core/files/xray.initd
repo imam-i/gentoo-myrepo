@@ -1,0 +1,22 @@
+#!/sbin/openrc-run
+
+[ "${RC_SVCNAME}" != "xray" ] && XR_CFGNAME="${RC_SVCNAME#*.}."
+
+description="Xray"
+command="/usr/bin/xray"
+command_args="run -config /etc/xray/config.${XR_CFGNAME}json"
+command_user="xray:xray"
+supervisor=supervise-daemon
+respawn_period=5
+pidfile="/run/xray.${XR_CFGNAME}pid"
+output_log="/var/log/xray/xray.${XR_CFGNAME}log"
+error_log="/var/log/xray/xray.${XR_CFGNAME}log"
+
+depend() {
+	need net
+}
+
+start_pre() {
+	checkpath --directory --mode 0750 --owner ${command_user} /var/log/xray
+	${command} run -test -config /etc/xray/config.${XR_CFGNAME}json >/dev/null || return 1
+}

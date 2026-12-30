@@ -4,7 +4,7 @@
 EAPI=7
 inherit git-r3
 
-DESCRIPTION="Simple terminal emulator for Wayland and X11 with OpenGL rendering."
+DESCRIPTION="Simple terminal emulator for Wayland and X11 with OpenGL rendering"
 HOMEPAGE="https://github.com/91861/wayst"
 EGIT_REPO_URI="https://github.com/91861/${PN}"
 

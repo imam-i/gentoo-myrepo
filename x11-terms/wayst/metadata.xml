@@ -3,7 +3,7 @@
 <pkgmetadata>
 	<maintainer type="project">
 		<email>imam_i@mail.ru</email>
-		<name>wayst</name>
+		<name>Imam</name>
 		<description>
 			Simple terminal emulator for Wayland and X11 with OpenGL rendering and minimal dependencies.
 			This is roughly alpha quality, expect bugs!

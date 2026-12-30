@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>imam_i@mail.ru</email>
+		<name>Imam</name>
+	</maintainer>
+	<longdescription lang="en">
+		Project X originates from XTLS protocol, providing a set of network tools such as Xray-core and REALITY.
+	</longdescription>
+	<use>
+		<flag name="systemd">Create units for systemd (requires <pkg>sys-apps/systemd</pkg>)</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">XTLS/Xray-core</remote-id>
+	</upstream>
+</pkgmetadata>

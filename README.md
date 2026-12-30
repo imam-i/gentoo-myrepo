@@ -8,3 +8,14 @@ sync-type = git
 sync-uri = https://github.com/imam-i/gentoo-myrepo.git
 EOF
 ```
+
+## Check
+```
+cd /var/db/repos/gentoo-myrepo
+pkgcheck scan -k error,warning
+```
+
+## Create Manifest
+```
+ebuild *.ebuild manifest
+```

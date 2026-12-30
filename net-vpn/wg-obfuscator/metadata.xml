@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>imam_i@mail.ru</email>
+		<name>Imam</name>
+	</maintainer>
+	<longdescription lang="en">
+		WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">ClusterM/wg-obfuscator</remote-id>
+	</upstream>
+</pkgmetadata>

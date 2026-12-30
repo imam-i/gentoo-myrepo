@@ -2,11 +2,10 @@
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=7
-inherit
 
-DESCRIPTION="A minimal terminal emulator for Wayland on Linux."
+DESCRIPTION="A minimal terminal emulator for Wayland on Linux"
 HOMEPAGE="https://github.com/ii8/havoc"
-SRC_URI="https://github.com/ii8/${PN}/archive/refs/tags/${PV}.tar.gz"
+SRC_URI="https://github.com/ii8/${PN}/archive/refs/tags/${PV}.tar.gz -> ${P}.tar.gz"
 
 LICENSE="MIT"
 SLOT="0"
