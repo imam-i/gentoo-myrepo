@@ -1,0 +1,15 @@
+#!/sbin/openrc-run
+# Copyright 2027 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+name="filestub daemon"
+description="File storage sign-in API"
+command=/usr/bin/filestub
+command_user="filestub:filestub"
+supervisor="supervise-daemon"
+respawn_period=5
+
+depend() {
+	need net
+	before caddy
+}

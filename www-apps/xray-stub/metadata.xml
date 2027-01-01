@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>imam_i@mail.ru</email>
+		<name>Imam</name>
+	</maintainer>
+	<longdescription lang="en">
+		This is the authorization page, a placeholder for the real website that Xray is disguised as.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">imam-i/xray-stub</remote-id>
+	</upstream>
+</pkgmetadata>
